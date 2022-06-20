@@ -6,7 +6,7 @@ Welcome to the Seohyun's MLOps Curriculum wiki!
 ### What is MLOps
 
 ## Phase 1: Basic DevOps
-1. Git
+1. [Git](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5B1-1%5D-Git)
 2. Restful API
 3. Database
 4. Develop

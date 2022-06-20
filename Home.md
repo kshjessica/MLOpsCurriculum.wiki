@@ -7,7 +7,7 @@ Welcome to the Seohyun's MLOps Curriculum wiki!
 
 ## Phase 1: Basic DevOps
 1. [Git](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5B1-1%5D-Git)
-2. Restful API
+2. [Restful API](https://github.com/kshjessica/MLOpsCurriculum/wiki/P1)-2.-RESTful-API)
 3. Database
 4. Develop
 5. Docker

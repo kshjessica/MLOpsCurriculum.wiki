@@ -1,4 +1,4 @@
-Welcome to the Seohyun's MLOps Curriculum wiki!
+Welcome to the Seohyun's Corca MLOps Curriculum wiki!
 
 # Table Of Contents
 ## Introduction

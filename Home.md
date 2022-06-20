@@ -9,7 +9,7 @@ Welcome to the Seohyun's MLOps Curriculum wiki!
 1. [Git](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5BP1%5D-1.-Git)
 2. [Restful API](https://github.com/kshjessica/MLOpsCurriculum/wiki/[P1]-2.-RESTful-API)
 3. Database
-4. Develop
+4. [Develop](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5BP1%5D-4.-Develop)
 5. Docker
 6. Cloud Computing Service
 

@@ -11,7 +11,7 @@ Welcome to the Seohyun's Corca MLOps Curriculum wiki!
 3. [Database](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5BP1%5D-3.-Database)
 4. [Develop](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5BP1%5D-4.-Develop)
 5. [Docker](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5BP1%5D-5.-Docker)
-6. [Cloud Computing Service](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5BP1%5D-5.-Cloud-Computing-Service)
+6. [Cloud Computing Service](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5BP1%5D-6.-Cloud-Computing-Service)
 
 ## Phase 2: Advanced DevOps
 1. Testing

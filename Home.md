@@ -14,7 +14,7 @@ Welcome to the Seohyun's Corca MLOps Curriculum wiki!
 6. [Cloud Computing Service](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5BP1%5D-6.-Cloud-Computing-Service)
 
 ## Phase 2: Advanced DevOps
-1. Testing
+1. [Testing](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5BP2%5D-1.-Testing)
 2. CI/CD
 3. IaC
 4. Monitoring

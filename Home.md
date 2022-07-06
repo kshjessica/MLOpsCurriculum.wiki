@@ -18,7 +18,7 @@ MLOps adds to the team the data scientists, who curate datasets and build AI mod
 
 ## Phase 2: Advanced DevOps
 1. [Testing](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5BP2%5D-1.-Testing)
-2. CI/CD
+2. [CI/CD](https://github.com/kshjessica/MLOpsCurriculum/wiki/%5BP2%5D-2.-CI-CD)
 3. IaC
 4. Monitoring
 5. Load Balancing
